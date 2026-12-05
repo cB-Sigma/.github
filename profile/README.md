@@ -27,6 +27,7 @@ The open-source division of [Codebucket Solutions](https://codebuckets.in)
 |---|---|
 | [**pqtun**](https://github.com/cB-Sigma/pqtun) | Post-quantum encryption for any TCP connection. One binary on each end of a link you can't change (a legacy app, a device, a database between sites): TLS 1.3 with hybrid ML-KEM key exchange only, ML-DSA keys pinned like SSH, no certificate authority, no silent fallback |
 | [**pqtsa**](https://github.com/cB-Sigma/pqtsa) | Post-quantum time-stamps that stay valid for decades. An RFC 3161 time-stamp authority signing with ML-DSA, and RFC 4998 evidence records that seal thousands of files under one time-stamp, renew before anything weakens, and rescue the RSA time-stamps you already have |
+| [**pqqr**](https://github.com/cB-Sigma/pqqr) | Post-quantum signed QR codes that still scan. Tickets, certificates and labels signed with ML-DSA through a transparency log, so a code carries a few hundred bytes of Merkle proof instead of a 2.4 KB signature. A command line tool, a Go library, and a [browser verifier](https://cb-sigma.github.io/pqqr/) that works offline |
 
 ### Σ &nbsp;machines
 
