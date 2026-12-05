@@ -21,6 +21,12 @@ The open-source division of [Codebucket Solutions](https://codebuckets.in)
 |---|---|
 | [**BetterMyAdmin**](https://github.com/cB-Sigma/better-myadmin) | phpMyAdmin, rebuilt: every feature for MySQL and MariaDB in a fast TypeScript and React app, no PHP, with a built-in MCP server for AI agents. A drop-in replacement for the phpmyadmin Docker image. [Docs](https://cb-sigma.github.io/better-myadmin/) |
 
+### Σ &nbsp;security
+
+| project | what it is |
+|---|---|
+| [**pqtun**](https://github.com/cB-Sigma/pqtun) | Post-quantum encryption for any TCP connection. One binary on each end of a link you can't change (a legacy app, a device, a database between sites): TLS 1.3 with hybrid ML-KEM key exchange only, ML-DSA keys pinned like SSH, no certificate authority, no silent fallback |
+
 ### Σ &nbsp;machines
 
 Protocol libraries in pure Go, for the meters, chargers, substations, buildings and devices that software has to talk to.
